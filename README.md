@@ -2,9 +2,7 @@
 
 **Auto2FA-US-firefox** es una extensión para **Firefox** que autocompleta el segundo factor de autenticación (TOTP) en la página de login multifactor de la Universidad de Sevilla, evitando tener que teclear el código manualmente cada vez.
 
-***
 **Nota:** Puedes acceder a la versión original de esta extensión para Chrome aquí: [Auto2FA-US-chrome](https://github.com/Jevimartinez/Auto2FA-US-chrome).
-***
 
 ---
 
