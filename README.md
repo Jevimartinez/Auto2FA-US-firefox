@@ -17,9 +17,9 @@
 
 ## Instalación del Add-on
 
-### Opción 1: (Fácil) Instalación desde Firefox Add-ons (Próximamente)
+### Opción 1: (Fácil) Instalación desde Firefox Add-ons
 
-1. Visita la página de Auto2FA-US en el **Mozilla Add-ons Store** (cuando esté disponible).
+1. Visita [la página de Auto2FA-US en el Mozilla Add-ons Store](https://addons.mozilla.org/es-ES/firefox/addon/auto2fa-us/).
 2. Haz click en **"Añadir a Firefox"**.
 3. Confirma la instalación cuando te lo solicite el navegador.
 4. La extensión aparecerá instalada automáticamente en tu navegador.
